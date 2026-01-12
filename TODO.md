@@ -1,0 +1,8 @@
+- [x] Create readme.md with project description
+- [x] Create requirements.txt with dependencies
+- [x] Create basic app.py with Flask skeleton
+- [x] Initialize Git repository
+- [x] Add remote origin to GitHub repo
+- [ ] Add files to Git
+- [ ] Commit changes
+- [ ] Push to GitHub repo
